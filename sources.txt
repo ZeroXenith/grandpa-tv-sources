@@ -3,8 +3,9 @@
 # - #BLOCK_HOST:域名或IP ：远程拉黑广告/错台/慢速限流服务器
 
 https://cdn.jsdelivr.net/gh/lorisffs/hebei-telecom-iptv@main/hebei-telecom.m3u
-https://cdn.jsdelivr.net/gh/LEEQQFF/TV@main/tv.m3u
 https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/live.m3u
+https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u
+https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u
 https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
 
 #BLOCK_HOST:107.150.60.122
@@ -28,3 +29,12 @@ https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
 #BLOCK_HOST:zby.130519.xyz
 #BLOCK_HOST:t.061899.xyz
 #BLOCK_HOST:118.193.115.2
+#BLOCK_HOST:183.11.239.36
+#BLOCK_HOST:121.199.48.54
+#BLOCK_HOST:8.138.7.223
+#BLOCK_HOST:120.76.248.139
+#BLOCK_HOST:outlivecloud-cdn.ysp.cctv.cn
+#BLOCK_HOST:bkoutlivecloud-cdn.ysp.cctv.cn
+#BLOCK_HOST:mobilelive-cnc-cdn.ysp.cctv.cn
+#BLOCK_HOST:bklive-dtocnc-cdn.ysp.cctv.cn
+#BLOCK_HOST:hlsliveali-cdn.ysp.cctv.cn
