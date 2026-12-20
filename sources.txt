@@ -2,11 +2,11 @@
 # - 普通 http/https 链接：直播源列表（优先国内高速中国IPTV直连 + 官方广电CDN，实测吞吐优选）
 # - #BLOCK_HOST:域名或IP ：远程拉黑广告/错台/慢速限流服务器
 
+https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv6/result.m3u
+https://cdn.jsdelivr.net/gh/Supprise0901/TVBox_live@main/live.txt
 https://cdn.jsdelivr.net/gh/lorisffs/hebei-telecom-iptv@main/hebei-telecom.m3u
 https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/live.m3u
 https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u
-https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u
-https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
 
 #BLOCK_HOST:107.150.60.122
 #BLOCK_HOST:198.204.228.26
@@ -38,3 +38,11 @@ https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
 #BLOCK_HOST:mobilelive-cnc-cdn.ysp.cctv.cn
 #BLOCK_HOST:bklive-dtocnc-cdn.ysp.cctv.cn
 #BLOCK_HOST:hlsliveali-cdn.ysp.cctv.cn
+#BLOCK_HOST:iptv.catvod.com
+#BLOCK_HOST:www.catvod.com
+#BLOCK_HOST:live.264788.xyz
+#BLOCK_HOST:www.yangshipin.cn
+#BLOCK_HOST:sagrad.org
+#BLOCK_HOST:58.56.162.102
+#BLOCK_HOST:27.129.145.110
+#BLOCK_HOST:118.122.144.115
