@@ -1,11 +1,10 @@
 ﻿# 极简电视远程总控直播源清单（手机在 GitHub 直接编辑保存即可远程生效）
 # - 普通 http/https 链接：直播源列表（支持 .m3u / .txt）
-# - #BLOCK_HOST:域名或IP ：远程拉黑广告假源服务器（发现任何插播广告假源，加一行即可全自动屏蔽）
+# - #BLOCK_HOST:域名或IP ：远程拉黑广告/错台假源服务器
 
 https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u
 https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
 https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/live.m3u
-https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
 https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u
 
 #BLOCK_HOST:107.150.60.122
@@ -23,3 +22,4 @@ https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u
 #BLOCK_HOST:php.jdshipin.com
 #BLOCK_HOST:txmov2.a.kwimgs.com
 #BLOCK_HOST:bp-resource-dfl.bestv.cn
+#BLOCK_HOST:liveplay-srs.voc.com.cn
