@@ -1,9 +1,22 @@
-﻿# 极简电视远程总控直播源清单（每行一个 .m3u 或 .txt 链接，# 开头为注释）
-# 修改本文件并保存后，电视盒子会在定时刷新或下次开机时自动拉取最新源，无需重装 App。
-# 建议优先使用 jsDelivr 加速链接（国内免 VPN 直连）。
+﻿# 极简电视远程总控直播源清单（手机在 GitHub 直接编辑保存即可远程生效）
+# - 普通 http/https 链接：直播源列表（支持 .m3u / .txt）
+# - #BLOCK_HOST:域名或IP ：远程拉黑广告假源服务器（以后发现任何插播广告假源，加一行即可屏蔽）
 
-https://fastly.jsdelivr.net/gh/CCSH/IPTV@main/live_lite.m3u
-https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
+https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u
+https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
+https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/live.m3u
 https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
-https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/cn.m3u
 https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u
+
+#BLOCK_HOST:107.150.60.122
+#BLOCK_HOST:198.204.228.26
+#BLOCK_HOST:198.204.240.250
+#BLOCK_HOST:69.30.245.50
+#BLOCK_HOST:38.75.136.137
+#BLOCK_HOST:63.141.230.178
+#BLOCK_HOST:74.91.26.218
+#BLOCK_HOST:173.208.212.130
+#BLOCK_HOST:204.12.221.218
+#BLOCK_HOST:php.jdshipin.com
+#BLOCK_HOST:txmov2.a.kwimgs.com
+#BLOCK_HOST:bp-resource-dfl.bestv.cn
