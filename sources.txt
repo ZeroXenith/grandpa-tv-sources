@@ -1,0 +1,9 @@
+﻿# 极简电视远程总控直播源清单（每行一个 .m3u 或 .txt 链接，# 开头为注释）
+# 修改本文件并保存后，电视盒子会在定时刷新或下次开机时自动拉取最新源，无需重装 App。
+# 建议优先使用 jsDelivr 加速链接（国内免 VPN 直连）。
+
+https://fastly.jsdelivr.net/gh/CCSH/IPTV@main/live_lite.m3u
+https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
+https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
+https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/cn.m3u
+https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u
