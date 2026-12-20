@@ -1,11 +1,12 @@
 ﻿# 极简电视远程总控直播源清单（手机在 GitHub 直接编辑保存即可远程生效）
-# - 普通 http/https 链接：直播源列表（支持 .m3u / .txt）
-# - #BLOCK_HOST:域名或IP ：远程拉黑广告/错台假源服务器
+# - 普通 http/https 链接：直播源列表（优先国内电信/直连高清源，延迟 50~150ms，秒开不卡）
+# - #BLOCK_HOST:域名或IP ：远程拉黑广告/错台/失效假源服务器
 
-https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u
-https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
+https://cdn.jsdelivr.net/gh/lorisffs/hebei-telecom-iptv@main/hebei-telecom.m3u
+https://cdn.jsdelivr.net/gh/Metruee/IPTV4self@main/output/cn.m3u
+https://cdn.jsdelivr.net/gh/LEEQQFF/TV@main/tv.m3u
 https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/live.m3u
-https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u
+https://cdn.jsdelivr.net/gh/HerbertHe/iptv-sources@gh-pages/o_cn.m3u
 
 #BLOCK_HOST:107.150.60.122
 #BLOCK_HOST:198.204.228.26
@@ -23,3 +24,7 @@ https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u
 #BLOCK_HOST:txmov2.a.kwimgs.com
 #BLOCK_HOST:bp-resource-dfl.bestv.cn
 #BLOCK_HOST:liveplay-srs.voc.com.cn
+#BLOCK_HOST:p2.bdstatic.com
+#BLOCK_HOST:kkk.888.3116598.xyz
+#BLOCK_HOST:zby.130519.xyz
+#BLOCK_HOST:t.061899.xyz
